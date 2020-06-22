@@ -5,7 +5,7 @@
 # Testing
 | Test  | Data   | Expected   | Actual  |  Comments |
 |---|:-:|:-:|:-:|---|
-| Miles to Feet  | fromUnit = “4”,fromValue = 1.0,toUnit = “1  | toValue = 5280  | toValue = 5280  |ok   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Miles to Feet  | fromUnit = “4”, fromValue = 1.0, toUnit = “1"  | toValue = 5280  | toValue = 5280  |ok   |
+| Miles to Feet  | fromUnit = “4”, fromValue = 2.0, toUnit = “1"  | toValue = 10560  | toValue = 10560  |ok   |
+| Miles to Feet  | fromUnit = “4”, fromValue = 1.0, toUnit = “2"  | toValue = 1609.34  | toValue = 1609.34  |ok   |
 
